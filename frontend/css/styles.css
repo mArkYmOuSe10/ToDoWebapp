@@ -1,0 +1,141 @@
+/* Import Google Fonts for a fancy, modern look */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500;600&display=swap');
+
+:root {
+  /* A modern, elegant dark theme palette */
+  --primary: #6366f1;       /* Deep Indigo */
+  --secondary: #ec4899;     /* Vibrant Pink */
+  --bg-dark: #0f172a;       /* Deep Slate */
+  --glass-bg: rgba(15, 23, 42, 0.6);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --text-light: #f8fafc;
+  --pink: #ff00f2;          /* Kept your original neon pink for accents */
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+  font-family: 'Poppins', sans-serif; 
+  margin: 0;
+  padding: 0;
+}
+
+/* Fancy serif font for headings and logos */
+h1, h2, h3, h4, h5, h6, .navbar-brand {
+  font-family: 'Playfair Display', serif;
+  letter-spacing: 0.5px;
+}
+
+.bg-img {
+  /* A stunning, deep Aurora mesh-gradient background */
+  background-color: var(--bg-dark);
+  background-image:
+    radial-gradient(circle 800px at 10% 20%, rgba(99, 102, 241, 0.35), transparent),
+    radial-gradient(circle 600px at 90% 80%, rgba(236, 72, 153, 0.3), transparent),
+    radial-gradient(circle 400px at 50% 50%, rgba(139, 92, 246, 0.25), transparent),
+    linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%);
+  min-height: 90vh;
+  height: auto;
+  background-size: cover;
+  background-position: center center;
+  background-attachment: fixed; /* Creates a fancy parallax effect when scrolling */
+  background-repeat: no-repeat;
+}
+
+.bg-img.dashboard {
+  min-height: auto;
+}
+
+/* Frosted Glassmorphism for Nav and Footer */
+nav,
+footer {
+  background-color: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--glass-border);
+  color: var(--text-light);
+}
+
+footer {
+  border-bottom: none;
+  border-top: 1px solid var(--glass-border);
+}
+
+.nav-link {
+  color: #cbd5e1; /* Soft gray for resting state */
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: var(--secondary); /* Pops with pink on hover */
+}
+
+.navbar-toggler {
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* High-end Gradient Buttons */
+.btn-primary {
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: white;
+  border: none;
+  border-radius: 8px; 
+  padding: 10px 24px;
+  font-weight: 500;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 15px rgba(236, 72, 153, 0.3);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #4f46e5, #db2777);
+  color: white;
+  transform: translateY(-2px); /* Lifts the button slightly */
+  box-shadow: 0 6px 20px rgba(236, 72, 153, 0.5);
+}
+
+form a {
+  text-decoration: none;
+  color: var(--secondary);
+  font-weight: 500;
+  transition: 0.2s ease-in-out;
+}
+
+form a:hover {
+  color: white;
+}
+
+/* Smoother Translucent Background for forms/cards */
+.bg-translucent {
+  background-color: rgba(15, 23, 42, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--glass-border);
+  border-radius: 12px; /* Smooth rounded corners */
+}
+
+#sortSelect:hover {
+  cursor: pointer;
+}
+
+/* Added a neon glow to your pink border */
+.pinkBorder {
+  border: 1px solid var(--pink);
+  box-shadow: 0 0 10px rgba(255, 0, 242, 0.4); 
+}
+
+textarea {
+  resize: none;
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--glass-border);
+  color: var(--text-light);
+  border-radius: 8px;
+  padding: 10px;
+}
+
+textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 8px rgba(99, 102, 241, 0.5);
+}
